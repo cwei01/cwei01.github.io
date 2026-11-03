@@ -200,6 +200,7 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <h2 id="news">News</h2>
 <div class="news-scroll-box">
   <ul>
+    <li><strong>2026.11:</strong> 1 paper accepted by WSDM 2027</li>
     <li><strong>2026.10:</strong> Serving as a Senior Program Committee (SPC) member for IJCAI 2027</li>
     <li><strong>2026.10:</strong> Received National Scholarship</li>
     <li><strong>2026.09:</strong> 1 paper accepted by NeurIPS 2026</li>
@@ -226,6 +227,15 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <h2 id="publications">Publications</h2>
 
  A complete list can be found in my [Google Scholar](https://scholar.google.com/citations?user=9CbQR44AAAAJ&hl=en). # denotes co-first author.
+
+<p class="publication-year"><strong>2027</strong></p>
+<ul class="publication-list">
+  <li>
+    <span class="publication-title">Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection</span>
+    <span class="publication-authors">Yiwen Chen, Kuan Li, <strong>Wei Chen</strong>, Yong Jiang, Shuai Wang, Zhao Zhang, Deqing Wang, Minhao Cheng, Fuzhen Zhuang</span>
+    <span class="publication-venue">ACM International Conference on Web Search and Data Mining (<strong>WSDM 2027</strong>)</span>
+  </li>
+</ul>
 
 <p class="publication-year"><strong>2026</strong></p>
 <ul class="publication-list">
