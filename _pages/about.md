@@ -200,6 +200,7 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <h2 id="news">News</h2>
 <div class="news-scroll-box">
   <ul>
+    <li><strong>2026.11:</strong> 1 paper accepted by Frontiers of Computer Science</li>
     <li><strong>2026.11:</strong> 1 paper accepted by WSDM 2027</li>
     <li><strong>2026.10:</strong> Serving as a Senior Program Committee (SPC) member for IJCAI 2027</li>
     <li><strong>2026.10:</strong> Received National Scholarship</li>
@@ -239,6 +240,11 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 
 <p class="publication-year"><strong>2026</strong></p>
 <ul class="publication-list">
+  <li>
+    <span class="publication-title">H<sup>2</sup>CLR: Hardness-Aware Hyperbolic Contrastive Learning for Recommendation</span>
+    <span class="publication-authors">Meng Yuan, Zhao Zhang, <strong>Wei Chen</strong>, Fuzhen Zhuang</span>
+    <span class="publication-venue">Frontiers of Computer Science (<strong>FCS</strong>)</span>
+  </li>
   <li>
     <span class="publication-title">Beyond Pairwise Supervision: Spectral Characteristic Matching for Data-Efficient Multimodal Alignment</span>
     <span class="publication-authors">Xinchao Wang, Shuang Li, <strong>Wei Chen</strong>, Jingxuan Kang, Fuzhen Zhuang, Deqing Wang</span>
