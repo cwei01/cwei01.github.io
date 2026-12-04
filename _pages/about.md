@@ -200,6 +200,7 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <h2 id="news">News</h2>
 <div class="news-scroll-box">
   <ul>
+    <li><strong>2026.12:</strong> 2 papers accepted by AAAI 2027</li>
     <li><strong>2026.11:</strong> 1 paper accepted by Frontiers of Computer Science</li>
     <li><strong>2026.11:</strong> 1 paper accepted by WSDM 2027</li>
     <li><strong>2026.10:</strong> Serving as a Senior Program Committee (SPC) member for IJCAI 2027</li>
@@ -233,12 +234,12 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <ul class="publication-list">
   <li>
     <span class="publication-title">CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems</span>
-    <span class="publication-authors">Huishi Luo, Suixin Zhang, <strong>Wei Chen</strong>, Yiqing Wu, Longrui Chen, Fuzhen Zhuang<sup>*</sup>, Hao Geng</span>
+    <span class="publication-authors">Huishi Luo, Suixin Zhang, <strong>Wei Chen</strong>, Yiqing Wu, Longrui Chen, Fuzhen Zhuang, Hao Geng</span>
     <span class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>)</span>
   </li>
   <li>
     <span class="publication-title">Causality-inspired Spatio-Temporal Invariant Learning for CTR Prediction in On-Demand Delivery Services</span>
-    <span class="publication-authors">Yutian Xiao, Zhao Zhang, Meng Yuan, <strong>Wei Chen</strong>, Jia Chen, Yifei Rong, sunkai, Fuzhen Zhuang<sup>*</sup>, Xingxing Wang</span>
+    <span class="publication-authors">Yutian Xiao, Zhao Zhang, Meng Yuan, <strong>Wei Chen</strong>, Jia Chen, Yifei Rong, sunkai, Fuzhen Zhuang, Xingxing Wang</span>
     <span class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>)</span>
   </li>
   <li>
