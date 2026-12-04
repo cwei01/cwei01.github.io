@@ -232,6 +232,16 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <p class="publication-year"><strong>2027</strong></p>
 <ul class="publication-list">
   <li>
+    <span class="publication-title">CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems</span>
+    <span class="publication-authors">Huishi Luo, Suixin Zhang, <strong>Wei Chen</strong>, Yiqing Wu, Longrui Chen, Fuzhen Zhuang<sup>*</sup>, Hao Geng</span>
+    <span class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>)</span>
+  </li>
+  <li>
+    <span class="publication-title">Causality-inspired Spatio-Temporal Invariant Learning for CTR Prediction in On-Demand Delivery Services</span>
+    <span class="publication-authors">Yutian Xiao, Zhao Zhang, Meng Yuan, <strong>Wei Chen</strong>, Jia Chen, Yifei Rong, sunkai, Fuzhen Zhuang<sup>*</sup>, Xingxing Wang</span>
+    <span class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI 2027</strong>)</span>
+  </li>
+  <li>
     <span class="publication-title">Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection</span>
     <span class="publication-authors">Yiwen Chen, Kuan Li, <strong>Wei Chen</strong>, Yong Jiang, Shuai Wang, Zhao Zhang, Deqing Wang, Minhao Cheng, Fuzhen Zhuang</span>
     <span class="publication-venue">ACM International Conference on Web Search and Data Mining (<strong>WSDM 2027</strong>)</span>
