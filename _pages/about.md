@@ -200,6 +200,7 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 <h2 id="news">News</h2>
 <div class="news-scroll-box">
   <ul>
+    <li><strong>2026.12:</strong> 2 papers accepted by ICLR 2027</li>
     <li><strong>2026.12:</strong> 2 papers accepted by AAAI 2027</li>
     <li><strong>2026.11:</strong> 1 paper accepted by Frontiers of Computer Science</li>
     <li><strong>2026.11:</strong> 1 paper accepted by WSDM 2027</li>
@@ -232,6 +233,16 @@ My research interests lie in **Large Language Models (LLMs)** and **Recommender 
 
 <p class="publication-year"><strong>2027</strong></p>
 <ul class="publication-list">
+  <li>
+    <span class="publication-title">Learning Multiresolution Relevance for Hierarchical Generative Retrieval</span>
+    <span class="publication-authors">Weihao Shen, <strong>Wei Chen</strong>, Fuwei Zhang, Guojun Liu, Qingsong Hua, Wei Lin, Fuzhen Zhuang</span>
+    <span class="publication-venue">International Conference on Learning Representations (<strong>ICLR 2027</strong>)</span>
+  </li>
+  <li>
+    <span class="publication-title">Residual Trajectory Distillation for Generative Retrieval</span>
+    <span class="publication-authors">Weihao Shen, <strong>Wei Chen</strong>, Fuwei Zhang, Guojun Liu, Qingsong Hua, Wei Lin, Fuzhen Zhuang</span>
+    <span class="publication-venue">International Conference on Learning Representations (<strong>ICLR 2027</strong>)</span>
+  </li>
   <li>
     <span class="publication-title">CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems</span>
     <span class="publication-authors">Huishi Luo, Suixin Zhang, <strong>Wei Chen</strong>, Yiqing Wu, Longrui Chen, Fuzhen Zhuang, Hao Geng</span>
